@@ -1,0 +1,40 @@
+{
+  "name": "pactda-sign-pocketbase",
+  "version": "1.0.0",
+  "description": "PocketBase backend for DocuSign POC on Monad blockchain",
+  "main": "test-setup.js",
+  "scripts": {
+    "test": "node test-setup.js",
+    "dev": "pocketbase.exe serve --http=\"0.0.0.0:8090\" --dev",
+    "start": "pocketbase.exe serve --http=\"0.0.0.0:8090\"",
+    "setup": "npm install && npm test",
+    "validate": "node -e \"console.log('Validating PocketBase setup...'); require('./test-setup.js').testConnection().then(() => console.log('✅ Setup valid')).catch(err => { console.log('❌ Setup invalid:', err.message); process.exit(1); })\""
+  },
+  "keywords": [
+    "pocketbase",
+    "blockchain",
+    "document-signing",
+    "monad",
+    "web3",
+    "docusign"
+  ],
+  "author": "DocuSign POC Team",
+  "license": "MIT",
+  "dependencies": {
+    "pocketbase": "^0.21.3"
+  },
+  "devDependencies": {
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/pactda-sign-poc"
+  },
+  "bugs": {
+    "url": "https://github.com/your-org/pactda-sign-poc/issues"
+  },
+  "homepage": "https://github.com/your-org/pactda-sign-poc#readme"
+}

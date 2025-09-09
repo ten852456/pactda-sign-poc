@@ -1,0 +1,32 @@
+{
+  "name": "contract",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "clean": "hardhat clean",
+    "test": "hardhat test",
+    "test:gas": "hardhat test --reporter gas",
+    "deploy": "hardhat run scripts/deploy-monad.ts",
+    "deploy:monad": "hardhat run scripts/deploy-monad.ts --network monad",
+    "deploy:sepolia": "hardhat run scripts/deploy-monad.ts --network sepolia",
+    "deploy:enhanced": "hardhat run scripts/deploy-enhanced.ts",
+    "deploy:enhanced:monad": "hardhat run scripts/deploy-enhanced.ts --network monad",
+    "deploy:enhanced:sepolia": "hardhat run scripts/deploy-enhanced.ts --network sepolia",
+    "verify": "hardhat verify --network monad",
+    "size": "hardhat size-contracts",
+    "export-abi": "node -e \"console.log(JSON.stringify(require('./artifacts/contracts/DocumentSigner.sol/DocumentSigner.json').abi, null, 2))\" > DocumentSigner-abi.json"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.0",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@types/node": "^22.8.5",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.0",
+    "typescript": "~5.8.0",
+    "viem": "^2.30.0"
+  }
+}
